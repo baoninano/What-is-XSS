@@ -4,13 +4,20 @@
     <title>検索機械</title>
 </head>
 <body>
-    <h1>検索結果:</h1>
+    <h1>検索機械</h1>
     <p>「<span></span>」見検索結果</p>
+    
+    <hr>
+
+    <label for="input_query">入力欄:</label>
+    <input type="text" id="input_query" placeholder="入力所">
+    <button onclick="updateSpan()">表示</button>
 
     <script>
-        const urlParams = new URLSearchParams(window.location.search);
-        const query = urlParams.get('q');
-        document.querySelector('span').innerHTML = query;
+        function updateSpan() {
+            const query = document.getElementById('input_query').value;
+            document.querySelector('span').innerHTML = query;
+        }
     </script>
 </body>
 </html>
