@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>検索機械</title>
+</head>
+<body>
+    <h1>検索結果:</h1>
+    <p>「<span></span>」見検索結果</p>
+
+    <script>
+        const urlParams = new URLSearchParams(window.location.search);
+        const query = urlParams.get('q');
+        document.querySelector('span').innerHTML = query;
+    </script>
+</body>
+</html>
